@@ -13,6 +13,8 @@ env:
 
   # token
   PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+  # token for github search api (crawl source)
+  GH_TOKEN: ${{ secrets.PUSH_TOKEN }}
 
   # not check connective
   SKIP_ALIVE_CHECK: ${{ vars.SKIP_ALIVE_CHECK }}
