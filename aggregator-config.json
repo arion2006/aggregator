@@ -1,0 +1,164 @@
+{
+  "sites": [],
+  "crawl": {
+    "enable": true,
+    "exclude": "",
+    "max_fails": 5,
+    "include_nodes": true,
+    "persist": {
+      "subscribe": "crawledsubs",
+      "nodes": "crawledproxies"
+    },
+    "task": {
+      "rename": "",
+      "include": "",
+      "exclude": ""
+    },
+    "telegram": {
+      "enable": true,
+      "pages": 5,
+      "exclude": "",
+      "channels": {
+        "v2rayfree": {
+          "include": "",
+          "exclude": "",
+          "task": {
+            "rename": ""
+          },
+          "push_to": [
+            "aggregator"
+          ]
+        },
+        "proxyfree": {
+          "include": "",
+          "exclude": "",
+          "task": {
+            "rename": ""
+          },
+          "push_to": [
+            "aggregator"
+          ]
+        },
+        "ssrsub": {
+          "include": "",
+          "exclude": "",
+          "task": {
+            "rename": ""
+          },
+          "push_to": [
+            "aggregator"
+          ]
+        },
+        "v2ray_free": {
+          "include": "",
+          "exclude": "",
+          "task": {
+            "rename": ""
+          },
+          "push_to": [
+            "aggregator"
+          ]
+        },
+        "proxypool": {
+          "include": "",
+          "exclude": "",
+          "task": {
+            "rename": ""
+          },
+          "push_to": [
+            "aggregator"
+          ]
+        },
+        "freeproxy": {
+          "include": "",
+          "exclude": "",
+          "task": {
+            "rename": ""
+          },
+          "push_to": [
+            "aggregator"
+          ]
+        },
+        "freenode": {
+          "include": "",
+          "exclude": "",
+          "task": {
+            "rename": ""
+          },
+          "push_to": [
+            "aggregator"
+          ]
+        }
+      }
+    },
+    "github": {
+      "enable": true,
+      "pages": 3,
+      "push_to": [
+        "aggregator"
+      ],
+      "exclude": "",
+      "exclude_repos": []
+    },
+    "google": {
+      "enable": false
+    },
+    "yandex": {
+      "enable": false
+    },
+    "twitter": {
+      "enable": false,
+      "users": {}
+    },
+    "repositories": [],
+    "pages": [],
+    "scripts": []
+  },
+  "groups": {
+    "aggregator": {
+      "emoji": true,
+      "list_only": true,
+      "targets": {
+        "clash": "aggregator-clash",
+        "singbox": "aggregator-singbox",
+        "v2ray": "aggregator-v2ray"
+      },
+      "regularize": {
+        "enable": true,
+        "locate": true,
+        "residential": false,
+        "digits": 2
+      }
+    }
+  },
+  "storage": {
+    "engine": "gist",
+    "items": {
+      "aggregator-clash": {
+        "username": "arion2006",
+        "gist_id": "78e1aaa371481fee2b9debcf231fd4d9",
+        "filename": "clash.yaml"
+      },
+      "aggregator-singbox": {
+        "username": "arion2006",
+        "gist_id": "78e1aaa371481fee2b9debcf231fd4d9",
+        "filename": "singbox.json"
+      },
+      "aggregator-v2ray": {
+        "username": "arion2006",
+        "gist_id": "78e1aaa371481fee2b9debcf231fd4d9",
+        "filename": "v2ray.txt"
+      },
+      "crawledsubs": {
+        "username": "arion2006",
+        "gist_id": "78e1aaa371481fee2b9debcf231fd4d9",
+        "filename": "crawledsubs.txt"
+      },
+      "crawledproxies": {
+        "username": "arion2006",
+        "gist_id": "78e1aaa371481fee2b9debcf231fd4d9",
+        "filename": "crawledproxies.txt"
+      }
+    }
+  }
+}
