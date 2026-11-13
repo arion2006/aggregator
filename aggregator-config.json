@@ -121,7 +121,7 @@
       "targets": {
         "clash": "aggregator-clash",
         "singbox": "aggregator-singbox",
-        "v2ray": "aggregator-v2ray"
+        "mixed": "aggregator-v2ray"
       },
       "regularize": {
         "enable": true,
