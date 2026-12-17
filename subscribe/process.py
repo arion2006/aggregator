@@ -266,6 +266,18 @@ def aggregate(args: argparse.Namespace) -> None:
         targets = group.targets
         for target, storage_name in targets.items():
             persisted, content = False, " "
+            # fallback: if alive-checked nodes are all protocols that
+            # subconverter cannot express for this target (e.g. mieru),
+            # convert from the unchecked pool instead of pushing empty
+            convertible = {"ss", "vmess", "vless", "trojan", "hysteria", "hysteria2"}
+            if target in ("mixed", "v2ray", "singbox") and not any(
+                str(x.get("type", "")).lower() in convertible for x in nochecks
+            ):
+                pool = [x for x in proxies if str(x.get("type", "")).lower() in convertible][:100]
+                if pool:
+                    logger.info(f"no convertible alive node, fallback to unchecked pool: {len(pool)}, target: {target}")
+                    with open(os.path.join(PATH, "subconverter", source_file), "w+", encoding="utf8") as f:
+                        yaml.dump({"proxies": pool}, f, allow_unicode=True)
 
             # convert
             artifact = f"convert_{target}"
