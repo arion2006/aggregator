@@ -306,6 +306,15 @@ def aggregate(args: argparse.Namespace) -> None:
                         logger.error(f"base64 encode error, group: {k}, target: {target}, message: {str(e)}")
                         continue
 
+                # skip empty conversion results: pushing empty content
+                # deletes the file from the gist (e.g. only mieru nodes
+                # remain, which subconverter cannot express as links)
+                stripped = content.strip()
+                empty = not stripped or stripped in ('{"outbounds":[]}', '{"outbounds": []}', 'proxies: []')
+                if empty:
+                    logger.error(f"converted content empty, skip push to keep previous file, group: {k}, target: {target}")
+                    workflow.cleanup(os.path.join(PATH, "subconverter"), [dest_file, "generate.ini"])
+                    continue
                 # save to remote server
                 persisted = pushtool.push_to(
                     content=content,
