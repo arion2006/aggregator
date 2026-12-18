@@ -1,5 +1,67 @@
 {
-  "sites": [],
+  "sites": [
+    {
+      "name": "ruk1ng",
+      "subscribe": [
+        "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray"
+      ],
+      "enable": true,
+      "push_to": [
+        "aggregator"
+      ],
+      "check_alive": true,
+      "ignore_default_exclude": true
+    },
+    {
+      "name": "alirewa",
+      "subscribe": [
+        "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt",
+        "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub2.txt"
+      ],
+      "enable": true,
+      "push_to": [
+        "aggregator"
+      ],
+      "check_alive": true,
+      "ignore_default_exclude": true
+    },
+    {
+      "name": "barryfar",
+      "subscribe": [
+        "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt"
+      ],
+      "enable": true,
+      "push_to": [
+        "aggregator"
+      ],
+      "check_alive": true,
+      "ignore_default_exclude": true
+    },
+    {
+      "name": "eternity",
+      "subscribe": [
+        "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity.txt"
+      ],
+      "enable": true,
+      "push_to": [
+        "aggregator"
+      ],
+      "check_alive": true,
+      "ignore_default_exclude": true
+    },
+    {
+      "name": "pawdroid",
+      "subscribe": [
+        "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub"
+      ],
+      "enable": true,
+      "push_to": [
+        "aggregator"
+      ],
+      "check_alive": true,
+      "ignore_default_exclude": true
+    }
+  ],
   "crawl": {
     "enable": true,
     "exclude": "",
